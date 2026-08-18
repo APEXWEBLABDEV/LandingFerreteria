@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ManoMano | Todo en Ferretería, Bricolaje y Herramientas Profesionales</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mm: {
+                            teal: '#00A389',
+                            tealDark: '#008570',
+                            navy: '#0C1938',
+                            blue: '#0059B3',
+                            grayBg: '#F5F6F7',
+                            grayBorder: '#E2E8F0',
+                            yellow: '#FFD100',
+                            orange: '#FF5B00',
+                            text: '#223143'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    </style>
+</head>
+<body class="bg-mm-grayBg text-mm-text font-sans antialiased">
+
+    <!-- 1. TOPBAR DE PROMOCIÓN DE LANDING PAGE -->
+    <div class="bg-mm-yellow text-mm-navy px-4 py-2 text-xs font-bold text-center flex justify-center items-center gap-2 shadow-sm">
+        <span>⚡ ESPECIAL BRICOLAJE Y PROS: Hasta -40% + Envío Gratis en selección ManoExpress</span>
+        <a href="#catalogo" class="underline hover:opacity-80 hidden sm:inline">Ver ofertas activas →</a>
+    </div>
+
+    <!-- 2. HEADER MINIMALISTA DE LANDING PAGE -->
+    <header class="bg-white border-b border-mm-grayBorder sticky top-0 z-50">
+        <div class="max-w-[1280px] mx-auto px-4 py-3.5 flex items-center justify-between gap-4">
+            
+            <!-- Logo ManoMano -->
+            <a href="#" class="flex items-center gap-1 shrink-0">
+                <span class="text-2xl font-black tracking-tighter text-mm-navy">Mano<span class="text-mm-teal">Mano</span></span>
+                <span class="text-[10px] font-bold bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded border border-slate-200 ml-1">LANDING</span>
+            </a>
+
+            <!-- Accesos directos / CTAs de cabecera -->
+            <div class="flex items-center gap-3 text-xs font-bold">
+                <a href="#pro" class="hidden md:flex items-center gap-1.5 text-mm-blue bg-blue-50 hover:bg-blue-100 px-3 py-2 rounded-lg transition-colors">
+                    <span>💼</span>
+                    <span>¿Eres Profesional?</span>
+                </a>
+                <a href="#presupuesto" class="bg-mm-teal hover:bg-mm-tealDark text-white px-4 py-2 rounded-lg transition-colors shadow-sm">
+                    Solicitar Presupuesto
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. HERO SECTION DE ALTA CONVERSIÓN -->
+    <section class="bg-white border-b border-mm-grayBorder py-12 lg:py-16 overflow-hidden">
+        <div class="max-w-[1280px] mx-auto px-4 grid lg:grid-cols-12 gap-8 items-center">
+            
+            <div class="lg:col-span-7">
+                <div class="inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full mb-4">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    Más de 50.000 referencias en stock inmediato
+                </div>
+
+                <h1 class="text-3xl sm:text-5xl font-black text-mm-navy leading-[1.15] tracking-tight">
+                    Tu material de <span class="text-mm-teal">Ferretería y Bricolaje</span> al mejor precio online
+                </h1>
+
+                <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed max-w-xl">
+                    Herramientas de marcas líderes (Bosch, Makita, DeWalt, Kärcher), cerrajería de seguridad y equipamiento para reformas con envío directo en 24/48h.
+                </p>
+
+                <!-- Beneficios clave rápidos -->
+                <div class="mt-6 grid grid-cols-2 gap-3 text-xs font-semibold text-slate-700">
+                    <div class="flex items-center gap-2">
+                        <span class="text-mm-teal font-black text-base">✓</span> Envíos Gratis con ManoExpress
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-mm-teal font-black text-base">✓</span> Garantía oficial de fabricante
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-mm-teal font-black text-base">✓</span> Factura con IVA para Pros
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-mm-teal font-black text-base">✓</span> Devolución sin complicaciones
+                    </div>
+                </div>
+
+                <!-- Botones CTA principales -->
+                <div class="mt-8 flex flex-col sm:flex-row gap-3">
+                    <a href="#catalogo" class="bg-mm-teal hover:bg-mm-tealDark text-white text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-xl shadow-md text-center transition-all">
+                        📦 Explorar Ofertas
+                    </a>
+                    <a href="#presupuesto" class="bg-slate-100 hover:bg-slate-200 text-mm-navy border border-slate-300 text-xs font-bold uppercase tracking-wider px-6 py-3.5 rounded-xl text-center transition-all">
+                        📄 Pedir Presupuesto a Medida
+                    </a>
+                </div>
+
+                <!-- Prueba Social / Marcas -->
+                <div class="mt-8 pt-6 border-t border-slate-100 flex items-center gap-6 text-xs font-bold text-slate-400">
+                    <span>Marcas Oficiales:</span>
+                    <span class="text-slate-700 font-black">BOSCH</span>
+                    <span class="text-slate-700 font-black">MAKITA</span>
+                    <span class="text-slate-700 font-black">DEWALT</span>
+                    <span class="text-slate-700 font-black">KÄRCHER</span>
+                </div>
+            </div>
+
+            <!-- Módulo de Oferta Destacada / Hero Card -->
+            <div class="lg:col-span-5">
+                <div class="bg-mm-grayBg border border-mm-grayBorder rounded-2xl p-5 shadow-sm relative">
+                    <span class="absolute top-4 left-4 z-10 bg-mm-orange text-white text-[10px] font-black px-2.5 py-1 rounded-md uppercase">
+                        OFERTA BASTIÓN DE LA SEMANA
+                    </span>
+                    <div class="overflow-hidden rounded-xl h-64 bg-white flex items-center justify-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80" alt="Taladro Bosch Pro" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between text-xs mb-1">
+                            <span class="font-bold text-slate-400">BOSCH PROFESSIONAL</span>
+                            <span class="text-amber-500 font-bold">★ 4.8 (320 valoraciones)</span>
+                        </div>
+                        <h3 class="text-base font-bold text-mm-navy">Kit Taladro Percutor 18V + 2 Baterías Litio 2.0Ah</h3>
+                        <p class="text-xs text-slate-500 mt-1">Incluye maletín de transporte L-BOXX y juego de 35 accesorios.</p>
+                        
+                        <div class="mt-4 pt-3 border-t border-slate-200 flex items-center justify-between">
+                            <div>
+                                <span class="text-xs text-slate-400 line-through block">169,00 €</span>
+                                <span class="text-2xl font-black text-mm-navy">99,95 €</span>
+                            </div>
+                            <a href="#presupuesto" class="bg-mm-teal hover:bg-mm-tealDark text-white text-xs font-bold px-4 py-2.5 rounded-lg transition-colors">
+                                Comprar Ahora
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. TRUST BADGES / MÓDULO DE GARANTÍA -->
+    <section class="bg-mm-navy text-white py-6">
+        <div class="max-w-[1280px] mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-xs">
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">🚀</span>
+                <span class="font-bold text-white">ManoExpress 24/48h</span>
+                <span class="text-slate-400 text-[11px]">Envíos prioritarios a obra o taller</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">🛡️</span>
+                <span class="font-bold text-white">Pago 100% Seguro</span>
+                <span class="text-slate-400 text-[11px]">Encriptación bancaria SSL</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">⭐</span>
+                <span class="font-bold text-white">+100.000 Clientes</span>
+                <span class="text-slate-400 text-[11px]">Valoración media 4.7/5 estrellas</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <span class="text-2xl mb-1">💼</span>
+                <span class="font-bold text-white">Servicio ManoMano Pro</span>
+                <span class="text-slate-400 text-[11px]">Precios netos y atención dedicada</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CATÁLOGO / PRODUCTOS DESTACADOS EN LANDING PAGE -->
+    <section id="catalogo" class="py-12">
+        <div class="max-w-[1280px] mx-auto px-4">
+            
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-mm-teal font-bold text-xs uppercase tracking-wider block mb-1">Catálogo Seleccionado</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-mm-navy">Los productos más vendidos de ferretería</h2>
+                <p class="text-xs text-slate-500 mt-1">Aprovecha los descuentos directos de fabricante por tiempo limitado.</p>
+            </div>
+
+            <!-- Grid de productos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Producto 1 -->
+                <div class="bg-white border border-mm-grayBorder rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50 rounded-xl overflow-hidden mb-3 relative">
+                            <span class="absolute top-2 left-2 bg-mm-teal text-white text-[9px] font-black px-2 py-0.5 rounded">ManoExpress</span>
+                            <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=400&q=80" alt="Amoladora" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase">MAKITA</span>
+                        <h3 class="text-sm font-bold text-mm-navy line-clamp-2 mt-0.5">Amoladora Angular 840W 115mm Pro</h3>
+                        <div class="text-amber-500 text-xs font-bold mt-1">★ 4.9 <span class="text-slate-400 font-normal">(89)</span></div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-slate-400 line-through block">71,50 €</span>
+                            <span class="text-xl font-black text-mm-navy">49,95 €</span>
+                        </div>
+                        <a href="#presupuesto" class="bg-mm-teal hover:bg-mm-tealDark text-white text-xs font-bold px-3 py-2 rounded-lg transition-colors">Pedir</a>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="bg-white border border-mm-grayBorder rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50 rounded-xl overflow-hidden mb-3 relative">
+                            <span class="absolute top-2 left-2 bg-mm-orange text-white text-[9px] font-black px-2 py-0.5 rounded">-25%</span>
+                            <img src="https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=400&q=80" alt="Maletín Herramientas" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase">STANLEY</span>
+                        <h3 class="text-sm font-bold text-mm-navy line-clamp-2 mt-0.5">Maletín de Herramientas Manuales 142 Piezas</h3>
+                        <div class="text-amber-500 text-xs font-bold mt-1">★ 4.7 <span class="text-slate-400 font-normal">(540)</span></div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-slate-400 line-through block">99,00 €</span>
+                            <span class="text-xl font-black text-mm-navy">79,90 €</span>
+                        </div>
+                        <a href="#presupuesto" class="bg-mm-teal hover:bg-mm-tealDark text-white text-xs font-bold px-3 py-2 rounded-lg transition-colors">Pedir</a>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="bg-white border border-mm-grayBorder rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50 rounded-xl overflow-hidden mb-3 relative">
+                            <span class="absolute top-2 left-2 bg-mm-teal text-white text-[9px] font-black px-2 py-0.5 rounded">ManoExpress</span>
+                            <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=400&q=80" alt="Cilindro Tesa" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase">TESA ASSA ABLOY</span>
+                        <h3 class="text-sm font-bold text-mm-navy line-clamp-2 mt-0.5">Cilindro de Seguridad TK100 Antibumping 30x30</h3>
+                        <div class="text-amber-500 text-xs font-bold mt-1">★ 4.8 <span class="text-slate-400 font-normal">(120)</span></div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-slate-400 line-through block">82,00 €</span>
+                            <span class="text-xl font-black text-mm-navy">64,50 €</span>
+                        </div>
+                        <a href="#presupuesto" class="bg-mm-teal hover:bg-mm-tealDark text-white text-xs font-bold px-3 py-2 rounded-lg transition-colors">Pedir</a>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="bg-white border border-mm-grayBorder rounded-2xl p-4 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-slate-50 rounded-xl overflow-hidden mb-3 relative">
+                            <span class="absolute top-2 left-2 bg-mm-orange text-white text-[9px] font-black px-2 py-0.5 rounded">OFERTA</span>
+                            <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=400&q=80" alt="Hidrolimpiadora Karcher" class="w-full h-full object-cover">
+                        </div>
+                        <span class="text-[10px] font-bold text-slate-400 uppercase">KÄRCHER</span>
+                        <h3 class="text-sm font-bold text-mm-navy line-clamp-2 mt-0.5">Hidrolimpiadora K3 Power Control 120 Bares</h3>
+                        <div class="text-amber-500 text-xs font-bold mt-1">★ 4.7 <span class="text-slate-400 font-normal">(410)</span></div>
+                    </div>
+                    <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <div>
+                            <span class="text-xs text-slate-400 line-through block">169,00 €</span>
+                            <span class="text-xl font-black text-mm-navy">129,00 €</span>
+                        </div>
+                        <a href="#presupuesto" class="bg-mm-teal hover:bg-mm-tealDark text-white text-xs font-bold px-3 py-2 rounded-lg transition-colors">Pedir</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECCIÓN ESPECIAL MANOMANO PRO (CONVERSIÓN B2B) -->
+    <section id="pro" class="bg-slate-900 text-white py-12">
+        <div class="max-w-[1280px] mx-auto px-4 grid md:grid-cols-12 gap-8 items-center">
+            <div class="md:col-span-7">
+                <span class="bg-mm-blue text-white text-[10px] font-black px-2.5 py-1 rounded uppercase tracking-wider">EXCLUSIVO PARA PROFESIONALES</span>
+                <h2 class="text-2xl sm:text-4xl font-black mt-3">¿Eres autónomo o empresa de reformas?</h2>
+                <p class="text-slate-400 text-xs sm:text-sm mt-2 leading-relaxed">
+                    Únete a ManoMano Pro y accede a precios netos sin IVA visible, catálogo exclusivo para obras y un gestor de cuenta dedicado.
+                </p>
+                <div class="mt-4 space-y-2 text-xs text-slate-300">
+                    <p>✓ Descuentos adicionales por volumen de compra.</p>
+                    <p>✓ Facturación centralizada con IVA deducible.</p>
+                    <p>✓ Entrega directa en obra o almacén.</p>
+                </div>
+            </div>
+            <div class="md:col-span-5 text-center md:text-right">
+                <a href="#presupuesto" class="inline-block bg-mm-yellow hover:bg-amber-400 text-mm-navy text-xs font-black uppercase tracking-wider px-8 py-4 rounded-xl transition-all shadow-lg">
+                    Alta Gratis en ManoMano Pro
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. FORMULARIO DE PRESUPUESTO / CAPTACIÓN DE LEADS -->
+    <section id="presupuesto" class="py-16 bg-white border-t border-mm-grayBorder">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="bg-mm-grayBg border border-mm-grayBorder rounded-3xl p-6 sm:p-10 shadow-sm">
+                
+                <div class="text-center mb-8">
+                    <span class="text-mm-teal font-bold text-xs uppercase tracking-wider block mb-1">Respuesta en menos de 2 horas</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-mm-navy">Solicita tu Pedido o Presupuesto</h2>
+                    <p class="text-xs text-slate-500 mt-1">Rellena el formulario y te confirmaremos disponibilidad y plazo de entrega.</p>
+                </div>
+
+                <form onsubmit="alert('¡Gracias! Tu solicitud ha sido enviada con éxito.'); return false;" class="space-y-4">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Nombre Completo *</label>
+                            <input type="text" required placeholder="Ej: Carlos Gómez" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-800 focus:outline-none focus:border-mm-teal">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Teléfono de contacto *</label>
+                            <input type="tel" required placeholder="Ej: 600 000 000" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-800 focus:outline-none focus:border-mm-teal">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Perfil de Cliente</label>
+                            <select class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-800 focus:outline-none focus:border-mm-teal">
+                                <option>Particular / Bricolaje</option>
+                                <option>Autónomo / Empresa (ManoMano Pro)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Producto de Interés</label>
+                            <select class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-800 focus:outline-none focus:border-mm-teal">
+                                <option>Taladro Percutor Bosch 18V (99,95€)</option>
+                                <option>Amoladora Makita 840W (49,95€)</option>
+                                <option>Maletín Herramientas Stanley (79,90€)</option>
+                                <option>Cilindro Tesa TK100 (64,50€)</option>
+                                <option>Hidrolimpiadora Kärcher K3 (129,00€)</option>
+                                <option>Otros / Presupuesto a medida</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Dirección o Código Postal de Entrega</label>
+                        <input type="text" required placeholder="Ej: Madrid, 28001" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-800 focus:outline-none focus:border-mm-teal">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Notas adicionales o cantidades</label>
+                        <textarea rows="3" placeholder="Indica si necesitas factura con NIF/CIF o especifica detalles de tu pedido..." class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-xs text-slate-800 focus:outline-none focus:border-mm-teal"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 bg-mm-teal hover:bg-mm-tealDark text-white font-bold text-xs uppercase tracking-wider rounded-xl shadow-md transition-all mt-2">
+                        🚀 RECIBIR PRESUPUESTO CONFIRMADO
+                    </button>
+                    
+                    <p class="text-[10px] text-slate-400 text-center">Tus datos están protegidos y solo se utilizarán para gestionar esta solicitud.</p>
+                </form>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER SIMPLIFICADO DE LANDING PAGE -->
+    <footer class="bg-mm-navy text-slate-400 py-8 text-xs border-t border-slate-800">
+        <div class="max-w-[1280px] mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+            <div>
+                <span class="text-xl font-black text-white">Mano<span class="text-mm-teal">Mano</span></span>
+                <p class="text-[11px] text-slate-500 mt-1">Landing Page optimizada de conversión para ferretería y bricolaje.</p>
+            </div>
+            <div class="text-[11px] text-slate-500">
+                &copy; 2026 ManoMano. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
